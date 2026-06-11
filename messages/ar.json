@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "kuliner": "المأكولات",
+    "tempatLayanan": "الأماكن والخدمات",
+    "infoKota": "معلومات المدينة",
+    "event": "الفعاليات",
+    "peta": "الخريطة",
+    "panduan": "الأدلة",
+    "pasangIklan": "أعلن معنا",
+    "lihatSemua": "عرض الكل",
+    "semuaKategori": "كل الفئات",
+    "panduanPekanbaru": "دليل بيكانبارو",
+    "tentangKawasan": "أدلة المناطق",
+    "bahasa": "اللغة",
+    "tersimpan": "المحفوظات",
+    "menu": "القائمة",
+    "groupKuliner": "المأكولات",
+    "groupGayaHidup": "نمط الحياة",
+    "groupLayanan": "الخدمات",
+    "groupBelanja": "التسوق",
+    "groupInfoKota": "معلومات المدينة",
+    "seputarKota": "أخبار المدينة",
+    "berita": "الأخبار",
+    "ceritaWarga": "قصص السكان",
+    "kegiatan": "الأنشطة",
+    "pelayananPublik": "الخدمات العامة",
+    "survei": "استطلاع",
+    "tentang": "حول"
+  },
+  "common": {
+    "skipToContent": "تخطَّ إلى المحتوى الرئيسي",
+    "home": "الرئيسية",
+    "loading": "جارٍ التحميل...",
+    "showingResults": "عرض {count} نتيجة",
+    "clearFilters": "مسح كل الفلاتر",
+    "allFilters": "كل الفلاتر",
+    "apply": "تطبيق",
+    "close": "إغلاق",
+    "readMore": "قراءة المزيد",
+    "viewDetail": "عرض التفاصيل",
+    "save": "حفظ",
+    "saved": "محفوظ",
+    "share": "مشاركة",
+    "copyLink": "نسخ الرابط",
+    "linkCopied": "تم نسخ الرابط!",
+    "call": "اتصال",
+    "whatsapp": "واتساب",
+    "openMaps": "فتح في الخرائط",
+    "loadMore": "تحميل المزيد",
+    "remaining": "(متبقٍ {count})",
+    "backToTop": "العودة للأعلى",
+    "emptyTitle": "لا توجد نتائج",
+    "emptySuggestion": "جرّب مسح الفلاتر أو تصفح الفئات الشائعة أدناه.",
+    "popularCategories": "الفئات الشائعة",
+    "relatedPosts": "منشورات ذات صلة",
+    "watchOnInstagram": "المشاهدة على إنستغرام",
+    "commentsOnInstagram": "تعليق على إنستغرام",
+    "translationFallback": "هذا المحتوى غير متوفر بعد باللغة {lang} — يتم عرض النسخة الإندونيسية.",
+    "likes": "إعجاب",
+    "shares": "مشاركات",
+    "min": "دقيقة",
+    "page": "صفحة"
+  },
+  "home": {
+    "heroTagline": "قصص ومعلومات ومأكولات بيكانبارو",
+    "heroSubtitle": "اكتشف أماكن الطعام والخدمات والفعاليات والقصص حول بيكانبارو.",
+    "searchPlaceholder": "ماذا تشتهي أن تأكل اليوم؟",
+    "thisWeekEvents": "فعاليات هذا الأسبوع",
+    "exploreAreas": "استكشف المناطق",
+    "latestContent": "أحدث المحتوى",
+    "viewAllEvents": "عرض كل الفعاليات"
+  },
+  "filter": {
+    "searchPlaceholder": "ابحث عن أماكن أو أخبار أو فعاليات...",
+    "category": "الفئة",
+    "location": "المنطقة",
+    "mealtime": "وقت الوجبة",
+    "sort": "الترتيب",
+    "sortNewest": "الأحدث",
+    "sortPopular": "الأكثر شهرة",
+    "filterTitle": "تصفية النتائج",
+    "group": "المجموعة"
+  },
+  "post": {
+    "infoTempat": "معلومات المكان",
+    "harga": "السعر",
+    "jamBuka": "ساعات العمل",
+    "telepon": "الهاتف",
+    "alamat": "العنوان",
+    "pembayaran": "طرق الدفع",
+    "fasilitas": "المرافق",
+    "promo": "العروض",
+    "publishedOn": "تاريخ النشر"
+  },
+  "breadcrumb": {
+    "home": "الرئيسية",
+    "kategori": "الفئة",
+    "lokasi": "المنطقة",
+    "event": "الفعالية",
+    "kawasan": "المنطقة",
+    "peta": "الخريطة",
+    "cari": "البحث",
+    "tersimpan": "المحفوظات"
+  },
+  "event": {
+    "thisWeek": "هذا الأسبوع",
+    "thisMonth": "هذا الشهر",
+    "all": "الكل",
+    "past": "فعاليات سابقة",
+    "today": "اليوم",
+    "tomorrow": "غدًا",
+    "free": "مجاني",
+    "addToCalendar": "أضف إلى تقويم Google",
+    "organizer": "الجهة المنظمة",
+    "category": "فئة الفعالية",
+    "viewLocation": "عرض الموقع",
+    "noEvents": "لا توجد فعاليات تطابق هذا الفلتر.",
+    "showPast": "عرض الفعاليات السابقة"
+  },
+  "map": {
+    "title": "خريطة الأماكن",
+    "viewAllInArea": "عرض الكل في هذه المنطقة",
+    "listView": "قائمة الأماكن"
+  },
+  "area": {
+    "mustTry": "يجب تجربتها",
+    "allPlaces": "القائمة الكاملة",
+    "otherAreas": "مناطق أخرى"
+  },
+  "footer": {
+    "about": "عن BroSisPKU",
+    "aboutText": "وسيلة إعلام ودليل محلي لمدينة بيكانبارو منذ عام 2014. قصص ومعلومات وأفضل المأكولات مباشرة من سكان المدينة.",
+    "popularCategories": "الفئات الشائعة",
+    "information": "معلومات",
+    "legal": "قانوني",
+    "privacy": "سياسة الخصوصية",
+    "about2": "حول",
+    "contact": "تواصل معنا",
+    "copyright": "© {year} BroSisPKU. جميع الحقوق محفوظة."
+  },
+  "search": {
+    "title": "نتائج البحث",
+    "resultsFor": "نتائج البحث عن \"{q}\"",
+    "places": "أماكن ومأكولات",
+    "news": "معلومات وأخبار",
+    "events": "فعاليات",
+    "noResults": "لا توجد نتائج لـ \"{q}\"",
+    "tryAgain": "جرّب كلمة مفتاحية أخرى أو تصفح الفئات الشائعة."
+  },
+  "wishlist": {
+    "title": "المحفوظات",
+    "empty": "لا توجد عناصر محفوظة بعد — ابدأ الاستكشاف واحفظ أماكنك المفضلة!",
+    "exploreCta": "استكشف الرئيسية"
+  },
+  "ad": {
+    "heroTitle": "أعلن مع BroSisPKU",
+    "heroSubtitle": "يشاهدنا أكثر من 700,000 من سكان بيكانبارو عبر 6 منصات منذ عام 2014",
+    "since": "منذ",
+    "platforms": "المنصات",
+    "followers": "المتابعون",
+    "monthlyReach": "الوصول الشهري",
+    "choosePackage": "اختر الباقة",
+    "contactWa": "تواصل عبر واتساب",
+    "faqTitle": "الأسئلة الشائعة"
+  },
+  "guide": {
+    "title": "دليل بيكانبارو",
+    "subtitle": "كل ما تحتاج معرفته عن مدينة بيكانبارو",
+    "tableOfContents": "المحتويات"
+  },
+  "notFound": {
+    "title": "الصفحة غير موجودة",
+    "subtitle": "عذرًا، الصفحة التي تبحث عنها غير متاحة أو تم نقلها.",
+    "backHome": "العودة إلى الرئيسية",
+    "tryCategory": "أو جرّب إحدى الفئات الشائعة التالية:"
+  },
+  "error": {
+    "title": "حدث خطأ ما",
+    "subtitle": "عذرًا، حدث خطأ أثناء تحميل هذه الصفحة.",
+    "retry": "إعادة المحاولة"
+  },
+  "admin": {
+    "title": "إدارة BroSisPKU",
+    "dashboard": "لوحة التحكم",
+    "konten": "المحتوى",
+    "event": "الفعاليات",
+    "kategori": "الفئات",
+    "logout": "تسجيل الخروج"
+  }
+}

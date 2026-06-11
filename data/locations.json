@@ -1,0 +1,17 @@
+[
+  { "slug": "panam", "name": "Panam", "description": "Kawasan kampus dan kos-kosan dengan ragam kuliner mahasiswa yang ramai dan terjangkau.", "lat": 0.4870, "lng": 101.3744 },
+  { "slug": "sukajadi", "name": "Sukajadi", "description": "Area perkotaan dengan pertokoan, kafe, dan pusat kuliner legendaris Pekanbaru.", "lat": 0.5286, "lng": 101.4309 },
+  { "slug": "marpoyan", "name": "Marpoyan", "description": "Kawasan pemukiman dan kuliner yang berkembang pesat di sisi timur kota.", "lat": 0.4938, "lng": 101.4569 },
+  { "slug": "simpang-tiga", "name": "Simpang Tiga", "description": "Persimpangan sibuk dekat bandara dengan banyak pilihan tempat makan.", "lat": 0.4625, "lng": 101.4486 },
+  { "slug": "tampan", "name": "Tampan", "description": "Wilayah berkembang dengan kafe-kafe baru dan suasana yang nyaman.", "lat": 0.4756, "lng": 101.3865 },
+  { "slug": "rumbai", "name": "Rumbai", "description": "Kawasan di seberang Sungai Siak dengan suasana lebih tenang dan asri.", "lat": 0.5523, "lng": 101.4135 },
+  { "slug": "senapelan", "name": "Senapelan", "description": "Kawasan bersejarah cikal bakal Kota Pekanbaru dengan pasar tradisionalnya.", "lat": 0.5340, "lng": 101.4434 },
+  { "slug": "tenayan-raya", "name": "Tenayan Raya", "description": "Wilayah industri dan permukiman yang terus berkembang di timur kota.", "lat": 0.5102, "lng": 101.5186 },
+  { "slug": "arengka", "name": "Arengka (HR Soebrantas)", "description": "Jalan utama dengan deretan ruko, mal, dan tempat nongkrong populer.", "lat": 0.4995, "lng": 101.4156 },
+  { "slug": "nangka", "name": "Jalan Nangka", "description": "Sentra kuliner malam dan tempat usaha kecil yang ramai pengunjung.", "lat": 0.5112, "lng": 101.4467 },
+  { "slug": "tuanku-tambusai", "name": "Tuanku Tambusai", "description": "Jalan protokol dengan kafe modern dan butik fashion.", "lat": 0.5234, "lng": 101.4378 },
+  { "slug": "sudirman", "name": "Sudirman", "description": "Pusat bisnis dan perkantoran di jantung Kota Pekanbaru.", "lat": 0.5171, "lng": 101.4488 },
+  { "slug": "riau", "name": "Jalan Riau", "description": "Akses utama menuju bandara dengan banyak hotel dan resto.", "lat": 0.4890, "lng": 101.4323 },
+  { "slug": "kulim", "name": "Kulim", "description": "Kawasan industri dengan kuliner dan kos pekerja yang berkembang.", "lat": 0.5380, "lng": 101.5320 },
+  { "slug": "garuda-sakti", "name": "Garuda Sakti", "description": "Jalan akses kampus dengan kafe dan kos mahasiswa yang padat.", "lat": 0.4661, "lng": 101.3633 }
+]

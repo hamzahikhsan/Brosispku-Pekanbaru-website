@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "kuliner": "グルメ",
+    "tempatLayanan": "店舗・サービス",
+    "infoKota": "都市情報",
+    "event": "イベント",
+    "peta": "地図",
+    "panduan": "ガイド",
+    "pasangIklan": "広告掲載",
+    "lihatSemua": "すべて見る",
+    "semuaKategori": "すべてのカテゴリー",
+    "panduanPekanbaru": "プカンバルガイド",
+    "tentangKawasan": "エリアガイド",
+    "bahasa": "言語",
+    "tersimpan": "保存済み",
+    "menu": "メニュー",
+    "groupKuliner": "グルメ",
+    "groupGayaHidup": "ライフスタイル",
+    "groupLayanan": "サービス",
+    "groupBelanja": "ショッピング",
+    "groupInfoKota": "都市情報",
+    "seputarKota": "街の最新情報",
+    "berita": "ニュース",
+    "ceritaWarga": "市民の声",
+    "kegiatan": "アクティビティ",
+    "pelayananPublik": "行政サービス",
+    "survei": "アンケート",
+    "tentang": "概要"
+  },
+  "common": {
+    "skipToContent": "メインコンテンツへスキップ",
+    "home": "ホーム",
+    "loading": "読み込み中...",
+    "showingResults": "{count} 件の結果を表示中",
+    "clearFilters": "すべてのフィルターを解除",
+    "allFilters": "すべてのフィルター",
+    "apply": "適用",
+    "close": "閉じる",
+    "readMore": "続きを読む",
+    "viewDetail": "詳細を見る",
+    "save": "保存",
+    "saved": "保存済み",
+    "share": "シェア",
+    "copyLink": "リンクをコピー",
+    "linkCopied": "リンクをコピーしました！",
+    "call": "電話する",
+    "whatsapp": "WhatsApp",
+    "openMaps": "地図で開く",
+    "loadMore": "もっと見る",
+    "remaining": "（残り{count}件）",
+    "backToTop": "トップに戻る",
+    "emptyTitle": "該当する結果がありません",
+    "emptySuggestion": "フィルターを解除するか、下記の人気カテゴリーをご覧ください。",
+    "popularCategories": "人気カテゴリー",
+    "relatedPosts": "関連記事",
+    "watchOnInstagram": "Instagramで見る",
+    "commentsOnInstagram": "件のInstagramコメント",
+    "translationFallback": "このコンテンツはまだ{lang}に対応していません。インドネシア語版を表示しています。",
+    "likes": "いいね",
+    "shares": "シェア数",
+    "min": "分",
+    "page": "ページ"
+  },
+  "home": {
+    "heroTagline": "プカンバルの物語、情報、グルメ",
+    "heroSubtitle": "プカンバル周辺のグルメ、サービス、イベント、ストーリーを発見しよう。",
+    "searchPlaceholder": "今日は何を食べたい気分？",
+    "thisWeekEvents": "今週のイベント",
+    "exploreAreas": "エリアを探す",
+    "latestContent": "最新コンテンツ",
+    "viewAllEvents": "すべてのイベントを見る"
+  },
+  "filter": {
+    "searchPlaceholder": "場所、ニュース、イベントを検索...",
+    "category": "カテゴリー",
+    "location": "エリア",
+    "mealtime": "食事の時間帯",
+    "sort": "並び替え",
+    "sortNewest": "新着順",
+    "sortPopular": "人気順",
+    "filterTitle": "結果を絞り込む",
+    "group": "グループ"
+  },
+  "post": {
+    "infoTempat": "店舗情報",
+    "harga": "価格帯",
+    "jamBuka": "営業時間",
+    "telepon": "電話番号",
+    "alamat": "住所",
+    "pembayaran": "支払い方法",
+    "fasilitas": "設備",
+    "promo": "プロモーション",
+    "publishedOn": "公開日"
+  },
+  "breadcrumb": {
+    "home": "ホーム",
+    "kategori": "カテゴリー",
+    "lokasi": "エリア",
+    "event": "イベント",
+    "kawasan": "エリア",
+    "peta": "地図",
+    "cari": "検索",
+    "tersimpan": "保存済み"
+  },
+  "event": {
+    "thisWeek": "今週",
+    "thisMonth": "今月",
+    "all": "すべて",
+    "past": "終了したイベント",
+    "today": "今日",
+    "tomorrow": "明日",
+    "free": "無料",
+    "addToCalendar": "Googleカレンダーに追加",
+    "organizer": "主催者",
+    "category": "イベントカテゴリー",
+    "viewLocation": "場所を見る",
+    "noEvents": "このフィルターに該当するイベントはありません。",
+    "showPast": "終了したイベントを表示"
+  },
+  "map": {
+    "title": "店舗マップ",
+    "viewAllInArea": "このエリアの全件を見る",
+    "listView": "リスト表示"
+  },
+  "area": {
+    "mustTry": "おすすめスポット",
+    "allPlaces": "すべてのリスト",
+    "otherAreas": "他のエリア"
+  },
+  "footer": {
+    "about": "BroSisPKUについて",
+    "aboutText": "2014年から続くプカンバルの地域メディア＆ディレクトリ。地元の人々によるストーリー、情報、グルメ情報をお届けします。",
+    "popularCategories": "人気カテゴリー",
+    "information": "情報",
+    "legal": "法的情報",
+    "privacy": "プライバシーポリシー",
+    "about2": "概要",
+    "contact": "お問い合わせ",
+    "copyright": "© {year} BroSisPKU. All rights reserved."
+  },
+  "search": {
+    "title": "検索結果",
+    "resultsFor": "「{q}」の検索結果",
+    "places": "店舗・グルメ",
+    "news": "情報・ニュース",
+    "events": "イベント",
+    "noResults": "「{q}」に一致する結果はありません",
+    "tryAgain": "別のキーワードを試すか、人気カテゴリーをご覧ください。"
+  },
+  "wishlist": {
+    "title": "保存済み",
+    "empty": "まだ保存されたものがありません。お気に入りの場所を探して保存しましょう！",
+    "exploreCta": "ホームを見る"
+  },
+  "ad": {
+    "heroTitle": "BroSisPKUに広告を掲載",
+    "heroSubtitle": "2014年から6つのプラットフォームでプカンバル住民70万人以上にリーチ",
+    "since": "創業",
+    "platforms": "プラットフォーム数",
+    "followers": "フォロワー数",
+    "monthlyReach": "月間リーチ数",
+    "choosePackage": "プランを選ぶ",
+    "contactWa": "WhatsAppで問い合わせる",
+    "faqTitle": "よくある質問"
+  },
+  "guide": {
+    "title": "プカンバルガイド",
+    "subtitle": "プカンバル市について知っておくべきすべてのこと",
+    "tableOfContents": "目次"
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "subtitle": "お探しのページは存在しないか、移動された可能性があります。",
+    "backHome": "ホームに戻る",
+    "tryCategory": "または、以下の人気カテゴリーをお試しください："
+  },
+  "error": {
+    "title": "エラーが発生しました",
+    "subtitle": "このページの読み込み中にエラーが発生しました。",
+    "retry": "再試行"
+  },
+  "admin": {
+    "title": "BroSisPKU 管理画面",
+    "dashboard": "ダッシュボード",
+    "konten": "コンテンツ",
+    "event": "イベント",
+    "kategori": "カテゴリー",
+    "logout": "ログアウト"
+  }
+}

@@ -1,0 +1,293 @@
+[
+  {
+    "id": "20001",
+    "slug": "konser-musik-akustik-senja-riau",
+    "title": "Konser Musik Akustik Senja Riau",
+    "category": "Musik",
+    "date_start": "2026-06-10T17:00:00.000Z",
+    "date_end": "2026-06-10T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "Anjungan Seni Idrus Tintin",
+    "address": "Anjungan Seni Idrus Tintin, Pekanbaru, Riau",
+    "lat": 0.48,
+    "lng": 101.42,
+    "price": "Rp50.000",
+    "is_free": false,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Nikmati malam musik akustik dengan musisi lokal Pekanbaru di tepian Sungai Siak.\n\n**Lokasi:** Anjungan Seni Idrus Tintin\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20001.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "sudirman"
+    ],
+    "i18n": {
+      "en": {
+        "title": "Konser Musik Akustik Senja Riau (EN)",
+        "description_md": "Nikmati malam musik akustik dengan musisi lokal Pekanbaru di tepian Sungai Siak."
+      }
+    }
+  },
+  {
+    "id": "20002",
+    "slug": "bazar-umkm-akhir-pekan-mall-ska",
+    "title": "Bazar UMKM Akhir Pekan Mall SKA",
+    "category": "Bazar",
+    "date_start": "2026-06-11T17:00:00.000Z",
+    "date_end": "2026-06-13T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "Area Parkir Mall SKA",
+    "address": "Area Parkir Mall SKA, Pekanbaru, Riau",
+    "lat": 0.484,
+    "lng": 101.425,
+    "price": "Gratis",
+    "is_free": true,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Bazar UMKM dengan puluhan tenant kuliner dan kerajinan lokal Pekanbaru.\n\n**Lokasi:** Area Parkir Mall SKA\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20002.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "sudirman"
+    ],
+    "i18n": {
+      "en": {
+        "title": "Bazar UMKM Akhir Pekan Mall SKA (EN)",
+        "description_md": "Bazar UMKM dengan puluhan tenant kuliner dan kerajinan lokal Pekanbaru."
+      }
+    }
+  },
+  {
+    "id": "20003",
+    "slug": "fun-run-5k-bukit-gajah",
+    "title": "Fun Run 5K Bukit Gajah",
+    "category": "Olahraga",
+    "date_start": "2026-06-12T17:00:00.000Z",
+    "date_end": "2026-06-12T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "Bukit Gajah Park",
+    "address": "Bukit Gajah Park, Pekanbaru, Riau",
+    "lat": 0.488,
+    "lng": 101.43,
+    "price": "Rp75.000",
+    "is_free": false,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Lari santai 5K untuk semua kalangan dengan rute mengelilingi taman kota.\n\n**Lokasi:** Bukit Gajah Park\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20003.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "panam"
+    ],
+    "i18n": {
+      "en": {
+        "title": "Fun Run 5K Bukit Gajah (EN)",
+        "description_md": "Lari santai 5K untuk semua kalangan dengan rute mengelilingi taman kota."
+      }
+    }
+  },
+  {
+    "id": "20004",
+    "slug": "pengajian-akbar-masjid-agung-an-nur",
+    "title": "Pengajian Akbar Masjid Agung An-Nur",
+    "category": "Keagamaan",
+    "date_start": "2026-06-18T17:00:00.000Z",
+    "date_end": "2026-06-18T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "Masjid Agung An-Nur",
+    "address": "Masjid Agung An-Nur, Pekanbaru, Riau",
+    "lat": 0.492,
+    "lng": 101.435,
+    "price": "Gratis",
+    "is_free": true,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Pengajian akbar bersama penceramah nasional, terbuka untuk umum.\n\n**Lokasi:** Masjid Agung An-Nur\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20004.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "sudirman"
+    ],
+    "i18n": {}
+  },
+  {
+    "id": "20005",
+    "slug": "komunitas-sepeda-pekanbaru-gowes-bareng",
+    "title": "Komunitas Sepeda Pekanbaru Gowes Bareng",
+    "category": "Komunitas",
+    "date_start": "2026-06-19T17:00:00.000Z",
+    "date_end": "2026-06-19T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "Taman Kota Tampan",
+    "address": "Taman Kota Tampan, Pekanbaru, Riau",
+    "lat": 0.496,
+    "lng": 101.44,
+    "price": "Gratis",
+    "is_free": true,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Gowes santai bareng komunitas sepeda Pekanbaru, cocok untuk pemula.\n\n**Lokasi:** Taman Kota Tampan\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20005.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "tampan"
+    ],
+    "i18n": {}
+  },
+  {
+    "id": "20006",
+    "slug": "pasar-malam-ramadan-sukajadi",
+    "title": "Pasar Malam Ramadan Sukajadi",
+    "category": "Bazar",
+    "date_start": "2026-06-20T17:00:00.000Z",
+    "date_end": "2026-06-22T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "Jalan Sudirman Sukajadi",
+    "address": "Jalan Sudirman Sukajadi, Pekanbaru, Riau",
+    "lat": 0.5,
+    "lng": 101.44500000000001,
+    "price": "Gratis",
+    "is_free": true,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Pasar malam dengan ratusan pedagang takjil dan kuliner khas Ramadan.\n\n**Lokasi:** Jalan Sudirman Sukajadi\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20006.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "sukajadi"
+    ],
+    "i18n": {}
+  },
+  {
+    "id": "20007",
+    "slug": "turnamen-futsal-antar-komunitas",
+    "title": "Turnamen Futsal Antar Komunitas",
+    "category": "Olahraga",
+    "date_start": "2026-06-21T17:00:00.000Z",
+    "date_end": "2026-06-21T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "GOR Tribuana",
+    "address": "GOR Tribuana, Pekanbaru, Riau",
+    "lat": 0.504,
+    "lng": 101.45,
+    "price": "Rp25.000",
+    "is_free": false,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Turnamen futsal terbuka untuk komunitas dan kantor se-Pekanbaru.\n\n**Lokasi:** GOR Tribuana\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20007.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "marpoyan"
+    ],
+    "i18n": {}
+  },
+  {
+    "id": "20008",
+    "slug": "festival-musik-indie-pekanbaru",
+    "title": "Festival Musik Indie Pekanbaru",
+    "category": "Musik",
+    "date_start": "2026-06-22T17:00:00.000Z",
+    "date_end": "2026-06-22T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "Purna MTQ",
+    "address": "Purna MTQ, Pekanbaru, Riau",
+    "lat": 0.508,
+    "lng": 101.455,
+    "price": "Rp35.000",
+    "is_free": false,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Panggung musik indie menampilkan band-band lokal terbaik Riau.\n\n**Lokasi:** Purna MTQ\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20008.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "rumbai"
+    ],
+    "i18n": {}
+  },
+  {
+    "id": "20009",
+    "slug": "workshop-umkm-naik-kelas",
+    "title": "Workshop UMKM Naik Kelas",
+    "category": "Komunitas",
+    "date_start": "2026-07-08T17:00:00.000Z",
+    "date_end": "2026-07-08T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "Gedung Daerah Riau",
+    "address": "Gedung Daerah Riau, Pekanbaru, Riau",
+    "lat": 0.512,
+    "lng": 101.46000000000001,
+    "price": "Gratis",
+    "is_free": true,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Workshop gratis untuk pelaku UMKM tentang digitalisasi dan pemasaran online.\n\n**Lokasi:** Gedung Daerah Riau\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20009.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "sudirman"
+    ],
+    "i18n": {}
+  },
+  {
+    "id": "20010",
+    "slug": "tabligh-akbar-tahun-baru-islam",
+    "title": "Tabligh Akbar Tahun Baru Islam",
+    "category": "Keagamaan",
+    "date_start": "2026-07-09T17:00:00.000Z",
+    "date_end": "2026-07-09T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "Masjid Raya Pekanbaru",
+    "address": "Masjid Raya Pekanbaru, Pekanbaru, Riau",
+    "lat": 0.516,
+    "lng": 101.465,
+    "price": "Gratis",
+    "is_free": true,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Tabligh akbar dalam rangka menyambut tahun baru Islam.\n\n**Lokasi:** Masjid Raya Pekanbaru\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20010.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "senapelan"
+    ],
+    "i18n": {}
+  },
+  {
+    "id": "20011",
+    "slug": "bazar-buku-murah-pekanbaru",
+    "title": "Bazar Buku Murah Pekanbaru",
+    "category": "Bazar",
+    "date_start": "2026-07-10T17:00:00.000Z",
+    "date_end": "2026-07-12T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "Perpustakaan Soeman HS",
+    "address": "Perpustakaan Soeman HS, Pekanbaru, Riau",
+    "lat": 0.52,
+    "lng": 101.47,
+    "price": "Gratis",
+    "is_free": true,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Bazar buku dengan diskon hingga 70% dari berbagai penerbit.\n\n**Lokasi:** Perpustakaan Soeman HS\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20011.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "sudirman"
+    ],
+    "i18n": {}
+  },
+  {
+    "id": "20012",
+    "slug": "senam-pagi-sehat-bersama-sudah-berlalu",
+    "title": "Senam Pagi Sehat Bersama (Sudah Berlalu)",
+    "category": "Olahraga",
+    "date_start": "2026-06-07T17:00:00.000Z",
+    "date_end": "2026-06-07T17:00:00.000Z",
+    "time": "19.00 - selesai WIB",
+    "venue": "Stadion Kaharudin Nasution",
+    "address": "Stadion Kaharudin Nasution, Pekanbaru, Riau",
+    "lat": 0.524,
+    "lng": 101.47500000000001,
+    "price": "Gratis",
+    "is_free": true,
+    "organizer": "BroSisPKU & Komunitas Lokal",
+    "description_md": "Senam pagi gratis untuk warga, dilengkapi doorprize menarik.\n\n**Lokasi:** Stadion Kaharudin Nasution\n\n**Catatan:** Bawa botol minum sendiri dan jaga kebersihan area acara.",
+    "thumbnail": "/images/events/20012.svg",
+    "instagram_url": "https://instagram.com/p/example",
+    "locations": [
+      "rumbai"
+    ],
+    "i18n": {}
+  }
+]

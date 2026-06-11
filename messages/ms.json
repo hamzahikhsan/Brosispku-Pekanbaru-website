@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "kuliner": "Kuliner",
+    "tempatLayanan": "Tempat & Perkhidmatan",
+    "infoKota": "Info Bandar",
+    "event": "Acara",
+    "peta": "Peta",
+    "panduan": "Panduan",
+    "pasangIklan": "Pasang Iklan",
+    "lihatSemua": "Lihat semua",
+    "semuaKategori": "Semua Kategori",
+    "panduanPekanbaru": "Panduan Pekanbaru",
+    "tentangKawasan": "Panduan Kawasan",
+    "bahasa": "Bahasa",
+    "tersimpan": "Disimpan",
+    "menu": "Menu",
+    "groupKuliner": "Kuliner",
+    "groupGayaHidup": "Gaya Hidup",
+    "groupLayanan": "Perkhidmatan",
+    "groupBelanja": "Beli-belah",
+    "groupInfoKota": "Info Bandar",
+    "seputarKota": "Sekitar Bandar",
+    "berita": "Berita",
+    "ceritaWarga": "Cerita Penduduk",
+    "kegiatan": "Aktiviti",
+    "pelayananPublik": "Perkhidmatan Awam",
+    "survei": "Tinjauan",
+    "tentang": "Tentang"
+  },
+  "common": {
+    "skipToContent": "Langkau ke kandungan utama",
+    "home": "Laman Utama",
+    "loading": "Memuatkan...",
+    "showingResults": "Memaparkan {count} hasil",
+    "clearFilters": "Kosongkan semua penapis",
+    "allFilters": "Semua Penapis",
+    "apply": "Guna",
+    "close": "Tutup",
+    "readMore": "Baca lagi",
+    "viewDetail": "Lihat Butiran",
+    "save": "Simpan",
+    "saved": "Disimpan",
+    "share": "Kongsi",
+    "copyLink": "Salin Pautan",
+    "linkCopied": "Pautan disalin!",
+    "call": "Telefon",
+    "whatsapp": "WhatsApp",
+    "openMaps": "Buka di Peta",
+    "loadMore": "Muat Lebih Banyak",
+    "remaining": "({count} lagi)",
+    "backToTop": "Kembali ke atas",
+    "emptyTitle": "Tiada hasil dijumpai",
+    "emptySuggestion": "Cuba kosongkan penapis atau jelajah kategori popular di bawah.",
+    "popularCategories": "Kategori Popular",
+    "relatedPosts": "Hantaran Berkaitan",
+    "watchOnInstagram": "Tonton di Instagram",
+    "commentsOnInstagram": "komen di Instagram",
+    "translationFallback": "Kandungan ini belum tersedia dalam {lang} — memaparkan Bahasa Indonesia.",
+    "likes": "Suka",
+    "shares": "Perkongsian",
+    "min": "min",
+    "page": "Halaman"
+  },
+  "home": {
+    "heroTagline": "Cerita, Info, Kuliner Pekanbaru",
+    "heroSubtitle": "Cari tempat makan, perkhidmatan, acara, dan cerita menarik di Pekanbaru.",
+    "searchPlaceholder": "Nak makan apa hari ini?",
+    "thisWeekEvents": "Acara Minggu Ini",
+    "exploreAreas": "Jelajah Kawasan",
+    "latestContent": "Kandungan Terkini",
+    "viewAllEvents": "Lihat Semua Acara"
+  },
+  "filter": {
+    "searchPlaceholder": "Cari tempat, berita, atau acara...",
+    "category": "Kategori",
+    "location": "Lokasi",
+    "mealtime": "Waktu Makan",
+    "sort": "Susun",
+    "sortNewest": "Terkini",
+    "sortPopular": "Popular",
+    "filterTitle": "Tapis Hasil",
+    "group": "Kumpulan"
+  },
+  "post": {
+    "infoTempat": "Info Tempat",
+    "harga": "Harga",
+    "jamBuka": "Waktu Operasi",
+    "telepon": "Telefon",
+    "alamat": "Alamat",
+    "pembayaran": "Pembayaran",
+    "fasilitas": "Kemudahan",
+    "promo": "Promosi",
+    "publishedOn": "Diterbitkan pada"
+  },
+  "breadcrumb": {
+    "home": "Laman Utama",
+    "kategori": "Kategori",
+    "lokasi": "Lokasi",
+    "event": "Acara",
+    "kawasan": "Kawasan",
+    "peta": "Peta",
+    "cari": "Carian",
+    "tersimpan": "Disimpan"
+  },
+  "event": {
+    "thisWeek": "Minggu Ini",
+    "thisMonth": "Bulan Ini",
+    "all": "Semua",
+    "past": "Acara Lepas",
+    "today": "Hari Ini",
+    "tomorrow": "Esok",
+    "free": "Percuma",
+    "addToCalendar": "Tambah ke Google Calendar",
+    "organizer": "Penganjur",
+    "category": "Kategori Acara",
+    "viewLocation": "Lihat Lokasi",
+    "noEvents": "Tiada acara untuk penapis ini.",
+    "showPast": "Tunjuk acara lepas"
+  },
+  "map": {
+    "title": "Peta Tempat",
+    "viewAllInArea": "Lihat semua di kawasan ini",
+    "listView": "Senarai Tempat"
+  },
+  "area": {
+    "mustTry": "Wajib Cuba",
+    "allPlaces": "Senarai Penuh",
+    "otherAreas": "Kawasan Lain"
+  },
+  "footer": {
+    "about": "Tentang BroSisPKU",
+    "aboutText": "Media & direktori hyperlocal Pekanbaru sejak 2014. Cerita, info, dan kuliner terbaik bandar Bertuah, terus daripada penduduknya.",
+    "popularCategories": "Kategori Popular",
+    "information": "Maklumat",
+    "legal": "Legal",
+    "privacy": "Dasar Privasi",
+    "about2": "Tentang",
+    "contact": "Hubungi Kami",
+    "copyright": "© {year} BroSisPKU. Hak cipta terpelihara."
+  },
+  "search": {
+    "title": "Hasil Carian",
+    "resultsFor": "Hasil carian untuk \"{q}\"",
+    "places": "Tempat & Kuliner",
+    "news": "Info & Berita",
+    "events": "Acara",
+    "noResults": "Tiada hasil untuk \"{q}\"",
+    "tryAgain": "Cuba kata kunci lain atau jelajah kategori popular."
+  },
+  "wishlist": {
+    "title": "Disimpan",
+    "empty": "Belum ada simpanan — mula jelajah dan simpan tempat kegemaran anda!",
+    "exploreCta": "Jelajah Laman Utama"
+  },
+  "ad": {
+    "heroTitle": "Pasang Iklan Bersama BroSisPKU",
+    "heroSubtitle": "Dilihat 700,000+ penduduk Pekanbaru merentasi 6 platform sejak 2014",
+    "since": "Sejak",
+    "platforms": "Platform",
+    "followers": "Pengikut",
+    "monthlyReach": "Jangkauan Bulanan",
+    "choosePackage": "Pilih Pakej",
+    "contactWa": "Tanya melalui WhatsApp",
+    "faqTitle": "Soalan Lazim"
+  },
+  "guide": {
+    "title": "Panduan Pekanbaru",
+    "subtitle": "Semua yang anda perlu tahu tentang Bandar Pekanbaru",
+    "tableOfContents": "Kandungan"
+  },
+  "notFound": {
+    "title": "Halaman Tidak Dijumpai",
+    "subtitle": "Maaf, halaman yang anda cari tidak tersedia atau telah dipindahkan.",
+    "backHome": "Kembali ke Laman Utama",
+    "tryCategory": "Atau cuba kategori popular berikut:"
+  },
+  "error": {
+    "title": "Ralat Berlaku",
+    "subtitle": "Maaf, ralat berlaku semasa memuatkan halaman ini.",
+    "retry": "Cuba Lagi"
+  },
+  "admin": {
+    "title": "Admin BroSisPKU",
+    "dashboard": "Papan Pemuka",
+    "konten": "Kandungan",
+    "event": "Acara",
+    "kategori": "Kategori",
+    "logout": "Log keluar"
+  }
+}

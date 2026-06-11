@@ -1,0 +1,38 @@
+[
+  { "slug": "restoran", "group": "kuliner", "name": "Restoran", "name_i18n": { "en": "Restaurant" }, "description": "Restoran dengan beragam menu untuk makan santai bersama keluarga atau teman.", "icon": "utensils" },
+  { "slug": "coffee-shop", "group": "kuliner", "name": "Coffee Shop", "name_i18n": { "en": "Coffee Shop" }, "description": "Tempat ngopi nyaman dengan suasana asyik untuk nongkrong dan kerja.", "icon": "coffee" },
+  { "slug": "kopitiam", "group": "kuliner", "name": "Kopitiam", "name_i18n": { "en": "Kopitiam" }, "description": "Kedai kopi gaya tradisional Melayu dengan menu sarapan khas.", "icon": "coffee" },
+  { "slug": "street-food", "group": "kuliner", "name": "Street Food", "name_i18n": { "en": "Street Food" }, "description": "Jajanan kaki lima legendaris dan kekinian di Pekanbaru.", "icon": "soup" },
+  { "slug": "bakery-dessert", "group": "kuliner", "name": "Bakery & Dessert", "name_i18n": { "en": "Bakery & Dessert" }, "description": "Toko roti, kue, dan dessert manis untuk teman bersantai.", "icon": "cake" },
+  { "slug": "masakan-nusantara", "group": "kuliner", "name": "Masakan Nusantara", "name_i18n": { "en": "Indonesian Cuisine" }, "description": "Aneka masakan khas Nusantara dengan cita rasa autentik.", "icon": "utensils-crossed" },
+  { "slug": "masakan-padang", "group": "kuliner", "name": "Masakan Padang", "name_i18n": { "en": "Padang Cuisine" }, "description": "Rumah makan Padang dengan rendang dan sambal khasnya.", "icon": "utensils-crossed" },
+  { "slug": "seafood", "group": "kuliner", "name": "Seafood", "name_i18n": { "en": "Seafood" }, "description": "Olahan hasil laut segar bakar maupun goreng.", "icon": "fish" },
+  { "slug": "mie-bakso", "group": "kuliner", "name": "Mie & Bakso", "name_i18n": { "en": "Noodles & Meatball" }, "description": "Mie ayam, bakso, dan pangsit favorit warga Pekanbaru.", "icon": "soup" },
+  { "slug": "ayam-bebek", "group": "kuliner", "name": "Ayam & Bebek", "name_i18n": { "en": "Chicken & Duck" }, "description": "Olahan ayam dan bebek goreng/bakar dengan sambal pedas.", "icon": "drumstick" },
+  { "slug": "minuman", "group": "kuliner", "name": "Minuman & Boba", "name_i18n": { "en": "Drinks & Boba" }, "description": "Minuman segar, boba, dan jus kekinian.", "icon": "cup-soda" },
+  { "slug": "cafe-resto", "group": "kuliner", "name": "Cafe & Resto", "name_i18n": { "en": "Cafe & Resto" }, "description": "Perpaduan cafe dan resto dengan suasana estetik.", "icon": "coffee" },
+
+  { "slug": "sarapan", "group": "mealtime", "name": "Sarapan", "name_i18n": { "en": "Breakfast" }, "description": "Pilihan tempat makan untuk memulai hari.", "icon": "sunrise" },
+  { "slug": "makan-siang", "group": "mealtime", "name": "Makan Siang", "name_i18n": { "en": "Lunch" }, "description": "Tempat makan siang favorit di sekitar Pekanbaru.", "icon": "sun" },
+  { "slug": "makan-malam", "group": "mealtime", "name": "Makan Malam", "name_i18n": { "en": "Dinner" }, "description": "Pilihan makan malam santai hingga spesial.", "icon": "moon" },
+  { "slug": "ngemil", "group": "mealtime", "name": "Ngemil", "name_i18n": { "en": "Snacking" }, "description": "Camilan ringan untuk menemani waktu santai.", "icon": "cookie" },
+  { "slug": "begadang", "group": "mealtime", "name": "Begadang", "name_i18n": { "en": "Late Night" }, "description": "Tempat makan yang buka hingga larut malam.", "icon": "moon-star" },
+
+  { "slug": "laundry", "group": "bisnis", "subgroup": "layanan", "name": "Laundry", "name_i18n": { "en": "Laundry" }, "description": "Jasa cuci dan setrika pakaian terdekat.", "icon": "shirt" },
+  { "slug": "klinik-kesehatan", "group": "bisnis", "subgroup": "layanan", "name": "Klinik & Kesehatan", "name_i18n": { "en": "Clinic & Health" }, "description": "Klinik, apotek, dan layanan kesehatan di Pekanbaru.", "icon": "stethoscope" },
+  { "slug": "salon-kecantikan", "group": "bisnis", "subgroup": "gaya-hidup", "name": "Salon & Kecantikan", "name_i18n": { "en": "Salon & Beauty" }, "description": "Salon, barbershop, dan perawatan kecantikan.", "icon": "scissors" },
+  { "slug": "fitness-gym", "group": "bisnis", "subgroup": "gaya-hidup", "name": "Fitness & Gym", "name_i18n": { "en": "Fitness & Gym" }, "description": "Tempat olahraga, gym, dan studio kebugaran.", "icon": "dumbbell" },
+  { "slug": "hotel-penginapan", "group": "bisnis", "subgroup": "gaya-hidup", "name": "Hotel & Penginapan", "name_i18n": { "en": "Hotel & Lodging" }, "description": "Pilihan hotel dan penginapan nyaman.", "icon": "bed" },
+  { "slug": "otomotif", "group": "bisnis", "subgroup": "layanan", "name": "Otomotif", "name_i18n": { "en": "Automotive" }, "description": "Bengkel, cuci mobil, dan jasa otomotif.", "icon": "car" },
+  { "slug": "fashion", "group": "bisnis", "subgroup": "belanja", "name": "Fashion", "name_i18n": { "en": "Fashion" }, "description": "Toko pakaian dan aksesoris kekinian.", "icon": "shirt" },
+  { "slug": "elektronik", "group": "bisnis", "subgroup": "belanja", "name": "Elektronik", "name_i18n": { "en": "Electronics" }, "description": "Toko gadget dan elektronik.", "icon": "smartphone" },
+  { "slug": "percetakan", "group": "bisnis", "subgroup": "layanan", "name": "Percetakan", "name_i18n": { "en": "Printing" }, "description": "Jasa cetak, sablon, dan percetakan.", "icon": "printer" },
+  { "slug": "jasa-pendidikan", "group": "bisnis", "subgroup": "layanan", "name": "Jasa Pendidikan", "name_i18n": { "en": "Education Services" }, "description": "Bimbel, kursus, dan jasa pendidikan.", "icon": "graduation-cap" },
+
+  { "slug": "seputar-kota", "group": "info", "name": "Seputar Kota", "name_i18n": { "en": "Around The City" }, "description": "Informasi seputar perkembangan Kota Pekanbaru.", "icon": "building-2" },
+  { "slug": "berita", "group": "info", "name": "Berita", "name_i18n": { "en": "News" }, "description": "Berita terkini seputar Pekanbaru dan Riau.", "icon": "newspaper" },
+  { "slug": "cerita-warga", "group": "info", "name": "Cerita Warga", "name_i18n": { "en": "Citizen Stories" }, "description": "Cerita dan pengalaman warga Pekanbaru.", "icon": "users" },
+  { "slug": "kegiatan", "group": "info", "name": "Kegiatan", "name_i18n": { "en": "Activities" }, "description": "Kegiatan komunitas dan acara warga.", "icon": "calendar-check" },
+  { "slug": "pelayanan-publik", "group": "info", "name": "Pelayanan Publik", "name_i18n": { "en": "Public Services" }, "description": "Info layanan publik dan administrasi kota.", "icon": "landmark" },
+  { "slug": "survei", "group": "info", "name": "Survei", "name_i18n": { "en": "Survey" }, "description": "Survei dan jajak pendapat warga Pekanbaru.", "icon": "clipboard-list" }
+]

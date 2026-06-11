@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "kuliner": "맛집",
+    "tempatLayanan": "장소 & 서비스",
+    "infoKota": "도시 정보",
+    "event": "이벤트",
+    "peta": "지도",
+    "panduan": "가이드",
+    "pasangIklan": "광고 문의",
+    "lihatSemua": "전체 보기",
+    "semuaKategori": "전체 카테고리",
+    "panduanPekanbaru": "프카바루 가이드",
+    "tentangKawasan": "지역 가이드",
+    "bahasa": "언어",
+    "tersimpan": "저장됨",
+    "menu": "메뉴",
+    "groupKuliner": "맛집",
+    "groupGayaHidup": "라이프스타일",
+    "groupLayanan": "서비스",
+    "groupBelanja": "쇼핑",
+    "groupInfoKota": "도시 정보",
+    "seputarKota": "도시 소식",
+    "berita": "뉴스",
+    "ceritaWarga": "주민 이야기",
+    "kegiatan": "활동",
+    "pelayananPublik": "공공 서비스",
+    "survei": "설문조사",
+    "tentang": "소개"
+  },
+  "common": {
+    "skipToContent": "본문으로 건너뛰기",
+    "home": "홈",
+    "loading": "불러오는 중...",
+    "showingResults": "{count}개의 결과 표시 중",
+    "clearFilters": "모든 필터 지우기",
+    "allFilters": "전체 필터",
+    "apply": "적용",
+    "close": "닫기",
+    "readMore": "더 읽기",
+    "viewDetail": "상세 보기",
+    "save": "저장",
+    "saved": "저장됨",
+    "share": "공유",
+    "copyLink": "링크 복사",
+    "linkCopied": "링크가 복사되었습니다!",
+    "call": "전화하기",
+    "whatsapp": "WhatsApp",
+    "openMaps": "지도에서 열기",
+    "loadMore": "더 보기",
+    "remaining": "(남은 {count}개)",
+    "backToTop": "맨 위로",
+    "emptyTitle": "결과가 없습니다",
+    "emptySuggestion": "필터를 지우거나 아래 인기 카테고리를 둘러보세요.",
+    "popularCategories": "인기 카테고리",
+    "relatedPosts": "관련 게시물",
+    "watchOnInstagram": "Instagram에서 보기",
+    "commentsOnInstagram": "개의 Instagram 댓글",
+    "translationFallback": "이 콘텐츠는 아직 {lang}로 제공되지 않습니다 — 인도네시아어로 표시됩니다.",
+    "likes": "좋아요",
+    "shares": "공유 수",
+    "min": "분",
+    "page": "페이지"
+  },
+  "home": {
+    "heroTagline": "프카바루의 이야기, 정보, 맛집",
+    "heroSubtitle": "프카바루의 맛집, 서비스, 이벤트, 이야기를 만나보세요.",
+    "searchPlaceholder": "오늘은 무엇을 먹을까요?",
+    "thisWeekEvents": "이번 주 이벤트",
+    "exploreAreas": "지역 둘러보기",
+    "latestContent": "최신 콘텐츠",
+    "viewAllEvents": "모든 이벤트 보기"
+  },
+  "filter": {
+    "searchPlaceholder": "장소, 뉴스, 이벤트 검색...",
+    "category": "카테고리",
+    "location": "지역",
+    "mealtime": "식사 시간",
+    "sort": "정렬",
+    "sortNewest": "최신순",
+    "sortPopular": "인기순",
+    "filterTitle": "결과 필터링",
+    "group": "그룹"
+  },
+  "post": {
+    "infoTempat": "장소 정보",
+    "harga": "가격대",
+    "jamBuka": "영업 시간",
+    "telepon": "전화번호",
+    "alamat": "주소",
+    "pembayaran": "결제 수단",
+    "fasilitas": "편의시설",
+    "promo": "프로모션",
+    "publishedOn": "게시일"
+  },
+  "breadcrumb": {
+    "home": "홈",
+    "kategori": "카테고리",
+    "lokasi": "지역",
+    "event": "이벤트",
+    "kawasan": "지역",
+    "peta": "지도",
+    "cari": "검색",
+    "tersimpan": "저장됨"
+  },
+  "event": {
+    "thisWeek": "이번 주",
+    "thisMonth": "이번 달",
+    "all": "전체",
+    "past": "지난 이벤트",
+    "today": "오늘",
+    "tomorrow": "내일",
+    "free": "무료",
+    "addToCalendar": "Google 캘린더에 추가",
+    "organizer": "주최자",
+    "category": "이벤트 카테고리",
+    "viewLocation": "위치 보기",
+    "noEvents": "이 필터에 해당하는 이벤트가 없습니다.",
+    "showPast": "지난 이벤트 보기"
+  },
+  "map": {
+    "title": "장소 지도",
+    "viewAllInArea": "이 지역 전체 보기",
+    "listView": "장소 목록"
+  },
+  "area": {
+    "mustTry": "꼭 가봐야 할 곳",
+    "allPlaces": "전체 목록",
+    "otherAreas": "다른 지역"
+  },
+  "footer": {
+    "about": "BroSisPKU 소개",
+    "aboutText": "2014년부터 시작된 프카바루의 하이퍼로컬 미디어 & 디렉토리. 현지 주민이 전하는 이야기, 정보, 최고의 맛집 정보를 만나보세요.",
+    "popularCategories": "인기 카테고리",
+    "information": "정보",
+    "legal": "법적 고지",
+    "privacy": "개인정보처리방침",
+    "about2": "소개",
+    "contact": "문의하기",
+    "copyright": "© {year} BroSisPKU. All rights reserved."
+  },
+  "search": {
+    "title": "검색 결과",
+    "resultsFor": "\"{q}\"에 대한 검색 결과",
+    "places": "장소 & 맛집",
+    "news": "정보 & 뉴스",
+    "events": "이벤트",
+    "noResults": "\"{q}\"에 대한 결과가 없습니다",
+    "tryAgain": "다른 키워드를 시도하거나 인기 카테고리를 둘러보세요."
+  },
+  "wishlist": {
+    "title": "저장됨",
+    "empty": "아직 저장한 항목이 없습니다 — 마음에 드는 장소를 찾아 저장해보세요!",
+    "exploreCta": "홈 둘러보기"
+  },
+  "ad": {
+    "heroTitle": "BroSisPKU와 함께 광고하기",
+    "heroSubtitle": "2014년부터 6개 플랫폼에서 70만 명 이상의 프카바루 주민에게 도달",
+    "since": "설립",
+    "platforms": "플랫폼 수",
+    "followers": "팔로워 수",
+    "monthlyReach": "월간 도달 수",
+    "choosePackage": "패키지 선택",
+    "contactWa": "WhatsApp으로 문의하기",
+    "faqTitle": "자주 묻는 질문"
+  },
+  "guide": {
+    "title": "프카바루 가이드",
+    "subtitle": "프카바루시에 대해 알아야 할 모든 것",
+    "tableOfContents": "목차"
+  },
+  "notFound": {
+    "title": "페이지를 찾을 수 없습니다",
+    "subtitle": "죄송합니다. 찾으시는 페이지가 없거나 이동되었습니다.",
+    "backHome": "홈으로 돌아가기",
+    "tryCategory": "또는 아래 인기 카테고리를 시도해보세요:"
+  },
+  "error": {
+    "title": "오류가 발생했습니다",
+    "subtitle": "이 페이지를 불러오는 중 오류가 발생했습니다.",
+    "retry": "다시 시도"
+  },
+  "admin": {
+    "title": "BroSisPKU 관리자",
+    "dashboard": "대시보드",
+    "konten": "콘텐츠",
+    "event": "이벤트",
+    "kategori": "카테고리",
+    "logout": "로그아웃"
+  }
+}

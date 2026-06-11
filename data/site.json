@@ -1,0 +1,58 @@
+{
+  "name": "BroSisPKU",
+  "tagline": "Cerita, Info, Kuliner Pekanbaru",
+  "founded_year": 2014,
+  "whatsapp": "+628117606600",
+  "social": {
+    "instagram": "https://instagram.com/brosispku",
+    "facebook": "https://facebook.com/brosispku",
+    "tiktok": "https://tiktok.com/@brosispku",
+    "youtube": "https://youtube.com/@brosispku",
+    "threads": "https://threads.net/@brosispku",
+    "x": "https://x.com/brosispku"
+  },
+  "stats": {
+    "followers_total": "700.000+",
+    "platforms": 6,
+    "since": 2014,
+    "monthly_reach": "2.500.000+"
+  },
+  "ad_packages": [
+    {
+      "slug": "paid-promote",
+      "name": "Paid Promote",
+      "price": "Mulai Rp150.000",
+      "description": "Promosikan bisnis Anda lewat 1 post Instagram Feed + Story BroSisPKU.",
+      "features": [
+        "1x Post Instagram Feed",
+        "1x Story Highlight 24 jam",
+        "Caption ditulis tim kreatif",
+        "Laporan jangkauan setelah posting"
+      ]
+    },
+    {
+      "slug": "paid-review",
+      "name": "Paid Review",
+      "price": "Mulai Rp350.000",
+      "description": "Review mendalam produk/tempat usaha Anda oleh tim BroSisPKU, lengkap dengan foto & video.",
+      "features": [
+        "Kunjungan & liputan langsung",
+        "1x Reels + 1x Post Feed",
+        "Artikel review di website",
+        "Dokumentasi foto profesional"
+      ]
+    },
+    {
+      "slug": "press-release",
+      "name": "Press Release",
+      "price": "Mulai Rp500.000",
+      "description": "Publikasikan rilis berita resmi bisnis/acara Anda di kanal BroSisPKU.",
+      "features": [
+        "Artikel berita di website",
+        "Distribusi ke 6 platform sosial",
+        "SEO-friendly publication",
+        "Arsip permanen di situs"
+      ]
+    }
+  ]
+}

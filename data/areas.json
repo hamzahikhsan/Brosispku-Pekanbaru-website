@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "pusat-kota",
+    "name": "Pusat Kota",
+    "name_i18n": {
+      "en": "City Center"
+    },
+    "intro_md": "Pusat Kota Pekanbaru adalah jantung aktivitas warga, mulai dari kuliner legendaris, perkantoran, hingga ikon kota seperti Jalan Riau dan Masjid Agung An-Nur.\n\nKawasan ini cocok dijelajahi dengan jalan kaki maupun kendaraan, dengan akses mudah ke berbagai tempat makan dan area bersejarah.\n\nDari kopitiam tua hingga kafe modern, Pusat Kota menyajikan perpaduan sejarah dan gaya hidup masa kini Pekanbaru.",
+    "hero_image": "/images/areas/pusat-kota.svg",
+    "must_try": [
+      "11005",
+      "11015",
+      "11002"
+    ],
+    "related_area_slugs": [
+      "panam"
+    ]
+  },
+  {
+    "slug": "panam",
+    "name": "Panam",
+    "name_i18n": {
+      "en": "Panam"
+    },
+    "intro_md": "Panam adalah kawasan kampus yang dipadati mahasiswa, dengan ribuan pilihan kuliner murah meriah hingga kafe kekinian untuk nongkrong dan mengerjakan tugas.\n\nKawasan ini berkembang sangat cepat seiring bertambahnya kos-kosan dan tempat usaha baru setiap bulannya.\n\nCocok untuk yang mencari makanan enak dengan harga ramah kantong khas mahasiswa.",
+    "hero_image": "/images/areas/panam.svg",
+    "must_try": [
+      "11007",
+      "11008",
+      "11015"
+    ],
+    "related_area_slugs": [
+      "pusat-kota"
+    ]
+  }
+]

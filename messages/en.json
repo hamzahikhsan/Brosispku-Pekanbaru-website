@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "kuliner": "Food & Drink",
+    "tempatLayanan": "Places & Services",
+    "infoKota": "City Info",
+    "event": "Events",
+    "peta": "Map",
+    "panduan": "Guides",
+    "pasangIklan": "Advertise",
+    "lihatSemua": "View all",
+    "semuaKategori": "All Categories",
+    "panduanPekanbaru": "Pekanbaru Guide",
+    "tentangKawasan": "Area Guides",
+    "bahasa": "Language",
+    "tersimpan": "Saved",
+    "menu": "Menu",
+    "groupKuliner": "Food & Drink",
+    "groupGayaHidup": "Lifestyle",
+    "groupLayanan": "Services",
+    "groupBelanja": "Shopping",
+    "groupInfoKota": "City Info",
+    "seputarKota": "Around The City",
+    "berita": "News",
+    "ceritaWarga": "Citizen Stories",
+    "kegiatan": "Activities",
+    "pelayananPublik": "Public Services",
+    "survei": "Survey",
+    "tentang": "About"
+  },
+  "common": {
+    "skipToContent": "Skip to main content",
+    "home": "Home",
+    "loading": "Loading...",
+    "showingResults": "Showing {count} results",
+    "clearFilters": "Clear all filters",
+    "allFilters": "All Filters",
+    "apply": "Apply",
+    "close": "Close",
+    "readMore": "Read more",
+    "viewDetail": "View Detail",
+    "save": "Save",
+    "saved": "Saved",
+    "share": "Share",
+    "copyLink": "Copy Link",
+    "linkCopied": "Link copied!",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "openMaps": "Open in Maps",
+    "loadMore": "Load More",
+    "remaining": "({count} left)",
+    "backToTop": "Back to top",
+    "emptyTitle": "No results found",
+    "emptySuggestion": "Try clearing filters or explore popular categories below.",
+    "popularCategories": "Popular Categories",
+    "relatedPosts": "Related Posts",
+    "watchOnInstagram": "Watch on Instagram",
+    "commentsOnInstagram": "comments on Instagram",
+    "translationFallback": "This content isn't available in {lang} yet — showing Indonesian.",
+    "likes": "Likes",
+    "shares": "Shares",
+    "min": "min",
+    "page": "Page"
+  },
+  "home": {
+    "heroTagline": "Stories, Info, and Food of Pekanbaru",
+    "heroSubtitle": "Discover places to eat, services, events, and stories around Pekanbaru.",
+    "searchPlaceholder": "What do you feel like eating today?",
+    "thisWeekEvents": "Events This Week",
+    "exploreAreas": "Explore Areas",
+    "latestContent": "Latest Content",
+    "viewAllEvents": "View All Events"
+  },
+  "filter": {
+    "searchPlaceholder": "Search places, news, or events...",
+    "category": "Category",
+    "location": "Location",
+    "mealtime": "Meal Time",
+    "sort": "Sort",
+    "sortNewest": "Newest",
+    "sortPopular": "Popular",
+    "filterTitle": "Filter Results",
+    "group": "Group"
+  },
+  "post": {
+    "infoTempat": "Place Info",
+    "harga": "Price",
+    "jamBuka": "Opening Hours",
+    "telepon": "Phone",
+    "alamat": "Address",
+    "pembayaran": "Payment",
+    "fasilitas": "Facilities",
+    "promo": "Promo",
+    "publishedOn": "Published on"
+  },
+  "breadcrumb": {
+    "home": "Home",
+    "kategori": "Category",
+    "lokasi": "Location",
+    "event": "Event",
+    "kawasan": "Area",
+    "peta": "Map",
+    "cari": "Search",
+    "tersimpan": "Saved"
+  },
+  "event": {
+    "thisWeek": "This Week",
+    "thisMonth": "This Month",
+    "all": "All",
+    "past": "Past Events",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "free": "Free",
+    "addToCalendar": "Add to Google Calendar",
+    "organizer": "Organizer",
+    "category": "Event Category",
+    "viewLocation": "View Location",
+    "noEvents": "No events match this filter.",
+    "showPast": "Show past events"
+  },
+  "map": {
+    "title": "Places Map",
+    "viewAllInArea": "View all in this area",
+    "listView": "Place List"
+  },
+  "area": {
+    "mustTry": "Must Try",
+    "allPlaces": "Full List",
+    "otherAreas": "Other Areas"
+  },
+  "footer": {
+    "about": "About BroSisPKU",
+    "aboutText": "Pekanbaru's hyperlocal media & directory since 2014. Stories, info, and the best food of the Bertuah city, straight from its people.",
+    "popularCategories": "Popular Categories",
+    "information": "Information",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "about2": "About",
+    "contact": "Contact Us",
+    "copyright": "© {year} BroSisPKU. All rights reserved."
+  },
+  "search": {
+    "title": "Search Results",
+    "resultsFor": "Search results for \"{q}\"",
+    "places": "Places & Food",
+    "news": "Info & News",
+    "events": "Events",
+    "noResults": "No results for \"{q}\"",
+    "tryAgain": "Try another keyword or explore popular categories."
+  },
+  "wishlist": {
+    "title": "Saved",
+    "empty": "Nothing saved yet — start exploring and save your favorite places!",
+    "exploreCta": "Explore Home"
+  },
+  "ad": {
+    "heroTitle": "Advertise with BroSisPKU",
+    "heroSubtitle": "Seen by 700,000+ Pekanbaru residents across 6 platforms since 2014",
+    "since": "Since",
+    "platforms": "Platforms",
+    "followers": "Followers",
+    "monthlyReach": "Monthly Reach",
+    "choosePackage": "Choose Package",
+    "contactWa": "Ask via WhatsApp",
+    "faqTitle": "Frequently Asked Questions"
+  },
+  "guide": {
+    "title": "Pekanbaru Guide",
+    "subtitle": "Everything you need to know about Pekanbaru City",
+    "tableOfContents": "Table of Contents"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "subtitle": "Sorry, the page you're looking for is unavailable or has been moved.",
+    "backHome": "Back to Home",
+    "tryCategory": "Or try one of these popular categories:"
+  },
+  "error": {
+    "title": "Something Went Wrong",
+    "subtitle": "Sorry, an error occurred while loading this page.",
+    "retry": "Try Again"
+  },
+  "admin": {
+    "title": "BroSisPKU Admin",
+    "dashboard": "Dashboard",
+    "konten": "Content",
+    "event": "Events",
+    "kategori": "Categories",
+    "logout": "Log out"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "kuliner": "Kuliner",
+    "tempatLayanan": "Tempat & Layanan",
+    "infoKota": "Info Kota",
+    "event": "Event",
+    "peta": "Peta",
+    "panduan": "Panduan",
+    "pasangIklan": "Pasang Iklan",
+    "lihatSemua": "Lihat semua",
+    "semuaKategori": "Semua Kategori",
+    "panduanPekanbaru": "Panduan Pekanbaru",
+    "tentangKawasan": "Halaman Kawasan",
+    "bahasa": "Bahasa",
+    "tersimpan": "Tersimpan",
+    "menu": "Menu",
+    "groupKuliner": "Kuliner",
+    "groupGayaHidup": "Gaya Hidup",
+    "groupLayanan": "Layanan",
+    "groupBelanja": "Belanja",
+    "groupInfoKota": "Info Kota",
+    "seputarKota": "Seputar Kota",
+    "berita": "Berita",
+    "ceritaWarga": "Cerita Warga",
+    "kegiatan": "Kegiatan",
+    "pelayananPublik": "Pelayanan Publik",
+    "survei": "Survei",
+    "tentang": "Tentang"
+  },
+  "common": {
+    "skipToContent": "Lewati ke konten utama",
+    "home": "Beranda",
+    "loading": "Memuat...",
+    "showingResults": "Menampilkan {count} hasil",
+    "clearFilters": "Hapus semua filter",
+    "allFilters": "Semua Filter",
+    "apply": "Terapkan",
+    "close": "Tutup",
+    "readMore": "Baca selengkapnya",
+    "viewDetail": "Lihat Detail",
+    "save": "Simpan",
+    "saved": "Tersimpan",
+    "share": "Bagikan",
+    "copyLink": "Salin Link",
+    "linkCopied": "Link disalin!",
+    "call": "Telepon",
+    "whatsapp": "WhatsApp",
+    "openMaps": "Buka di Maps",
+    "loadMore": "Muat Lebih Banyak",
+    "remaining": "({count} tersisa)",
+    "backToTop": "Kembali ke atas",
+    "emptyTitle": "Tidak ada hasil ditemukan",
+    "emptySuggestion": "Coba hapus filter atau jelajahi kategori populer di bawah ini.",
+    "popularCategories": "Kategori Populer",
+    "relatedPosts": "Postingan Serupa",
+    "watchOnInstagram": "Tonton di Instagram",
+    "commentsOnInstagram": "komentar di Instagram",
+    "translationFallback": "Konten ini belum tersedia dalam {lang} — menampilkan Bahasa Indonesia.",
+    "likes": "Suka",
+    "shares": "Dibagikan",
+    "min": "min",
+    "page": "Halaman"
+  },
+  "home": {
+    "heroTagline": "Cerita, Info, Kuliner Pekanbaru",
+    "heroSubtitle": "Temukan tempat makan, layanan, event, dan cerita seru seputar Pekanbaru.",
+    "searchPlaceholder": "Mau makan apa hari ini?",
+    "thisWeekEvents": "Event Minggu Ini",
+    "exploreAreas": "Jelajahi Kawasan",
+    "latestContent": "Konten Terbaru",
+    "viewAllEvents": "Lihat Semua Event"
+  },
+  "filter": {
+    "searchPlaceholder": "Cari tempat, berita, atau event...",
+    "category": "Kategori",
+    "location": "Lokasi",
+    "mealtime": "Waktu Makan",
+    "sort": "Urutkan",
+    "sortNewest": "Terbaru",
+    "sortPopular": "Populer",
+    "filterTitle": "Filter Hasil",
+    "group": "Kelompok"
+  },
+  "post": {
+    "infoTempat": "Info Tempat",
+    "harga": "Harga",
+    "jamBuka": "Jam Buka",
+    "telepon": "Telepon",
+    "alamat": "Alamat",
+    "pembayaran": "Pembayaran",
+    "fasilitas": "Fasilitas",
+    "promo": "Promo",
+    "publishedOn": "Dipublikasikan"
+  },
+  "breadcrumb": {
+    "home": "Beranda",
+    "kategori": "Kategori",
+    "lokasi": "Lokasi",
+    "event": "Event",
+    "kawasan": "Kawasan",
+    "peta": "Peta",
+    "cari": "Pencarian",
+    "tersimpan": "Tersimpan"
+  },
+  "event": {
+    "thisWeek": "Minggu Ini",
+    "thisMonth": "Bulan Ini",
+    "all": "Semua",
+    "past": "Sudah Berlalu",
+    "today": "Hari Ini",
+    "tomorrow": "Besok",
+    "free": "Gratis",
+    "addToCalendar": "Tambah ke Google Calendar",
+    "organizer": "Penyelenggara",
+    "category": "Kategori Event",
+    "viewLocation": "Lihat Lokasi",
+    "noEvents": "Tidak ada event untuk filter ini.",
+    "showPast": "Tampilkan event yang sudah berlalu"
+  },
+  "map": {
+    "title": "Peta Tempat",
+    "viewAllInArea": "Lihat semua di area ini",
+    "listView": "Daftar Tempat"
+  },
+  "area": {
+    "mustTry": "Wajib Coba",
+    "allPlaces": "Daftar Lengkap",
+    "otherAreas": "Kawasan Lainnya"
+  },
+  "footer": {
+    "about": "Tentang BroSisPKU",
+    "aboutText": "Media & direktori hyperlocal Pekanbaru sejak 2014. Cerita, info, dan kuliner terbaik kota Bertuah, langsung dari warganya.",
+    "popularCategories": "Kategori Populer",
+    "information": "Informasi",
+    "legal": "Legal",
+    "privacy": "Kebijakan Privasi",
+    "about2": "Tentang",
+    "contact": "Kontak Kami",
+    "copyright": "© {year} BroSisPKU. Seluruh hak cipta dilindungi."
+  },
+  "search": {
+    "title": "Hasil Pencarian",
+    "resultsFor": "Hasil pencarian untuk \"{q}\"",
+    "places": "Tempat & Kuliner",
+    "news": "Info & Berita",
+    "events": "Event",
+    "noResults": "Tidak ada hasil untuk \"{q}\"",
+    "tryAgain": "Coba kata kunci lain atau jelajahi kategori populer."
+  },
+  "wishlist": {
+    "title": "Tersimpan",
+    "empty": "Belum ada — mulai jelajah dan simpan tempat favoritmu!",
+    "exploreCta": "Jelajahi Beranda"
+  },
+  "ad": {
+    "heroTitle": "Pasang Iklan Bersama BroSisPKU",
+    "heroSubtitle": "Dilihat 700.000+ warga Pekanbaru lintas 6 platform sejak 2014",
+    "since": "Sejak",
+    "platforms": "Platform",
+    "followers": "Followers",
+    "monthlyReach": "Jangkauan Bulanan",
+    "choosePackage": "Pilih Paket",
+    "contactWa": "Tanya via WhatsApp",
+    "faqTitle": "Pertanyaan Umum"
+  },
+  "guide": {
+    "title": "Panduan Pekanbaru",
+    "subtitle": "Semua yang perlu kamu tahu tentang Kota Pekanbaru",
+    "tableOfContents": "Daftar Isi"
+  },
+  "notFound": {
+    "title": "Halaman Tidak Ditemukan",
+    "subtitle": "Maaf, halaman yang kamu cari tidak tersedia atau sudah dipindahkan.",
+    "backHome": "Kembali ke Beranda",
+    "tryCategory": "Atau coba kategori populer berikut:"
+  },
+  "error": {
+    "title": "Terjadi Kesalahan",
+    "subtitle": "Maaf, terjadi kesalahan saat memuat halaman ini.",
+    "retry": "Coba Lagi"
+  },
+  "admin": {
+    "title": "Admin BroSisPKU",
+    "dashboard": "Dashboard",
+    "konten": "Konten",
+    "event": "Event",
+    "kategori": "Kategori",
+    "logout": "Keluar"
+  }
+}
